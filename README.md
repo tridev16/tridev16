@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Tridev Piplode.</h1>
-- 🌱 I’m currently learning **DSA, JavaScript.**
+- I’m currently learning DSA, JavaScript.
 
-- 📫 How to reach me **tridevpiplode16@gmail.com**
+- How to reach me **tridevpiplode16@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
